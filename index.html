@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Produtos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Gerenciamento de Produtos</h1>
+
+    <div class="form-container">
+        <input type="text" id="name" placeholder="Nome do Produto">
+        <input type="text" id="description" placeholder="Descrição">
+        <input type="number" id="price" placeholder="Preço">
+        <input type="number" id="quantity" placeholder="Quantidade">
+        <button onclick="addProduct()">Adicionar Produto</button>
+    </div>
+
+    <h2>Produtos cadastrados</h2>
+
+    <div id="product-list" class="card-grid"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
